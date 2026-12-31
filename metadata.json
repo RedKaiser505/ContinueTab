@@ -1,0 +1,6 @@
+{
+  "name": "CueMark",
+  "description": "Lightweight dark studio media timeline saver with local storage sync, OneTab batch snapshots, timestamp notes, and downloadable Manifest V3 browser extension.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
